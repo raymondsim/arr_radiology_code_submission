@@ -1,0 +1,12 @@
+numpy
+opencv-python
+pandas
+pillow
+pytorch-lightning
+safetensors
+scikit-learn
+torch
+torchvision
+torchxrayvision
+tqdm
+transformers

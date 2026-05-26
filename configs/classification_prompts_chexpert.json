@@ -1,0 +1,14 @@
+{
+  "atelectasis": {
+    "positive": ["There is atelectasis.", "Atelectatic change is present."],
+    "negative": ["There is no atelectasis."]
+  },
+  "cardiomegaly": {
+    "positive": ["Cardiomegaly is present.", "The cardiac silhouette is enlarged."],
+    "negative": ["There is no cardiomegaly."]
+  },
+  "consolidation": {
+    "positive": ["Pulmonary consolidation is present."],
+    "negative": ["There is no consolidation."]
+  }
+}
